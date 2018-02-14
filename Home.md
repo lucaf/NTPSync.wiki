@@ -2,7 +2,7 @@
 
 NtpSync is a utility which implements an NTP client, based on **[Cristian's synchronization algorithm](https://en.wikipedia.org/wiki/Cristian%27s_algorithm)**.
 
-The package provides a C library and the relative Python wrapper plus an example of usage for python2.7 (NtpSyncTest.py).<br>
+The package provides a C library and the relative Python wrapper plus an example of usage for python2.7 (NtpSyncTest.py).
 The NTP client runs in a thread. 
 
 Supported platforms: OS X, Linux
